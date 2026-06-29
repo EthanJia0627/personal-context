@@ -30,3 +30,5 @@ Security defaults:
 - raw Codex sessions are never committed;
 - session archives are redacted and compressed;
 - auth files, browser profiles, plugin caches, and token-like files are blocked by validation.
+
+License: MIT.
