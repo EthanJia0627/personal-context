@@ -9,6 +9,8 @@ description: Initialize, maintain, sync, validate, and restore a private persona
 
 Manage a private, user-owned context capsule. Keep durable personal facts compact, keep raw materials separate, and use private GitHub plus redacted session archives only when the user explicitly wants cross-device sync.
 
+The reusable `personal-context` skill project may be public. Any generated personal context repository must be private by default because it contains user data.
+
 ## Workflow
 
 1. **Initialize a new context repo**
@@ -41,6 +43,7 @@ Manage a private, user-owned context capsule. Keep durable personal facts compac
 ## Rules
 
 - Do not upload secrets, auth files, browser profiles, plugin caches, or raw unredacted sessions.
+- Keep the reusable skill code/data model separate from generated private user data.
 - Ask before storing ambiguous, highly sensitive, or project-specific information in the core database.
 - Prefer scripts for filesystem sync, redaction, GitHub setup, validation, and session restore.
 - Keep generated user-specific `personal-db` skills path-based and explicit; the reusable `personal-context` skill must not hardcode any user's identity or paths.

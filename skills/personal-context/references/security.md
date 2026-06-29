@@ -2,6 +2,8 @@
 
 Defaults:
 
+- The reusable skill project may be public, but it must contain only generic code, templates, and docs.
+- Generated personal context repos contain user data and must be private by default.
 - Create GitHub repos as private.
 - Validate repo privacy before pushing sensitive context.
 - Never commit auth files, connector state, browser profiles, plugin caches, raw sessions, cookies, or credentials.
