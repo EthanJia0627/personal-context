@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.env.*
+auth.json
+credentials.json
+cookies.sqlite
+Login Data
+Local State
+ghp_*
+github_pat_*
+sk-*
+*.unredacted*
+*.raw.jsonl
+codex-session/*.jsonl
+codex-session/**/*.jsonl

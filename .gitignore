@@ -1,0 +1,27 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local generated context repos used while testing
+tmp/
+scratch/
+
+# Never commit raw or unredacted Codex session logs
+*.unredacted*
+*.raw.jsonl
+codex-session/*.jsonl
+codex-session/**/*.jsonl
+
+# Common secret/auth files
+.env
+.env.*
+auth.json
+credentials.json
+cookies.sqlite
+Login Data
+Local State
+ghp_*
+github_pat_*
+sk-*

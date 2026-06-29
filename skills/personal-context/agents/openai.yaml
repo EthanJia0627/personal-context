@@ -1,0 +1,4 @@
+interface:
+  display_name: "Personal Context"
+  short_description: "Private personal database and Codex context sync"
+  default_prompt: "Use $personal-context to initialize my private personal database and sync it across devices."
